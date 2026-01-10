@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* surfaces */
+  --surface-card: #1a1a1a;
+
+  /* text */
+  --text-primary: #f5f5f5;
+  --text-success: #02ca3a;
+
+  /* accents */
+  --accent-success: #02ca3a;
+  --accent-warning: #f6b100;
+}
+
+
+
+body {
+  font-family: 'Inter', sans-serif;
+}
